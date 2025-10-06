@@ -1,4 +1,3 @@
-// Aqui usamos Abstract Factory.
 // A ideia é ter uma fábrica que cria famílias de objetos relacionados (ex: meios de pagamento).
 // Assim, se o sistema quiser trocar de tipo de pagamento, só muda a fábrica.
 
@@ -50,3 +49,4 @@ public class Q2 {
     }
 
 }
+
